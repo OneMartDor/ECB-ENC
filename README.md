@@ -10,7 +10,7 @@ Python 3 Encryption AES-ECB
   pkg install python
   pkg install git
   git clone https://github.com/OneMartDor/ECB-ENC
-  cd AES-ECB
+  cd /storage/emulated/0/Download/Pyo-Encrypted-main/py_compile_enc
   pip install -r requirements.txt
   python main.py
   ```
@@ -24,7 +24,7 @@ Python 3 Encryption AES-ECB
   sudo apt install python-is-python3 -y
   sudo apt install git -y
   git clone https://github.com/OneMartDor/ECB-ENC
-  cd AES-ECB
+  cd /storage/emulated/0/Download/Pyo-Encrypted-main/py_compile_enc
   pip install -r requirements.txt
   python main.py
   ```
