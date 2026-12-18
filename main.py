@@ -72,8 +72,9 @@ def main():
     output_file = input_file.split('.')[0] + "_encrypted.py"
 
     with open(output_file, 'w') as file:
-        file.write(f"import base64\n")
-        file.write(f"aes_ebc=(")
+        file.write(f"#Ngapain Setan? Mau decrypt?\n")
+        file.write(f"#Tolol tukang record\n")
+        file.write(f"#Minimal Izin Dulu Kontol\n")
         for _ in range(3000):
            file.write('"404 Not Found","404 Not Found","404 Not Found","404 Not Found","404 Not Found",\n')
         file.write(")\n")
@@ -83,23 +84,8 @@ def main():
         file.write(f"key = {key}\n")
         file.write(f"aes_ebc2=(")
         for _ in range(3000):
-           file.write('"Your Wellcome","Your Wellcome","Your Wellcome","Your Wellcome","Your Wellcome",\n')
+           file.write('"404 Not Found","404 Not Found","404 Not Found","404 Not Found","404 Not Found",\n')
         file.write(")\n")
-        file.write(f"cipher = AES.new(key, AES.MODE_ECB)\n")
-        file.write(f"__________________________________________________________________________________________________________________ = binascii.a2b_base64({encrypted_code})\n")
-        file.write(f"________________________________________________________________________________________________________________ = unpad(cipher.decrypt(__________________________________________________________________________________________________________________), AES.block_size)\n")
-        file.write(f"______________________________________________________________________________________________________________ = marshal.loads(________________________________________________________________________________________________________________)\n")
-        file.write(f"_____________________________________________________________________________________________________________= exec\n")
-        file.write(f"________________________________________________________ = '{c}'\n")
-        file.write(f"_____________________________________________ = lambda: _____________________________________________________________________________________________________________(______________________________________________________________________________________________________________, globals())\n")
-        file.write(f"try:\n")
-        file.write(f"    if binascii.a2b_base64(________________________________________________________.encode()).decode('utf-8') != 'AmmarBN & VindraGanz':\n")
-        file.write(f"        raise Exception('Cannot run: Credit has been removed, access denied')\n")
-        file.write(f"    _____________________________________________()\n")
-        file.write(f"except Exception as e:\n")
-        file.write(f"    print('Error during execution:', e)\n")
-        file.write(f"    sys.exit(1)\n")
-        file.write(f"# Ngapain Setan? Mau decrypt? Tolol tukang record Minimal Izin Dulu Kontol")
 
 #    py_compile.compile(output_file,output_file)
     print("File has been successfully encrypted. Encrypted file is saved as:", output_file)
